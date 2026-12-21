@@ -1,0 +1,28 @@
+name: Truongshards
+version: '${project.version}'
+main: com.truong.shards.TruongShards
+api-version: '26.3'
+author: Truongnho_em
+description: Tien te Shards (tim dam) + PlaceholderAPI + Top Shards dialog
+softdepend: [PlaceholderAPI]
+
+commands:
+  shard:
+    description: Quan ly shards
+    usage: /shard <give|take> <player> <amount>
+    aliases: [shards]
+  topshards:
+    description: Xem top 10 shards
+    usage: /topshards
+    aliases: [topshard]
+  top:
+    description: /top shards - Xem top 10 shards
+    usage: /top shards
+
+permissions:
+  truongshards.use:
+    description: Xem top shards va so du
+    default: true
+  truongshards.admin:
+    description: Give / take shards
+    default: op
