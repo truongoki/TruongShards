@@ -1,0 +1,8 @@
+# Mau tim dam cua shards (hex)
+color: "#7B1FA2"
+
+# So nguoi hien trong top
+top-size: 10
+
+# Tu dong luu moi X giay
+autosave-seconds: 300
